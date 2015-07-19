@@ -1,6 +1,8 @@
 ## Concept
 
-## References
+Dynamically generate an Indiana Jones style travel sequence between 2 locations based on user input.
+
+## Reference
 
 * https://www.youtube.com/watch?v=5TY5Fp6O5iM
 
